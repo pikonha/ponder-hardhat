@@ -9,7 +9,7 @@
     "codegen": "ponder codegen",
     "lint": "eslint .",
     "typecheck": "tsc",
-    "test:node": "pnpm hardhat node --fork $RPC_URL",
+    "test:node": "dotenv -- sh -c 'pnpm hardhat node --fork \"$RPC_URL\"'",
     "test:hardhat": "hardhat test nodejs",
     "test": "start-server-and-test 'pnpm test:node' 8545 'ponder dev --disable-ui' 42069/ready 'pnpm test:hardhat'"
   },
@@ -18,6 +18,7 @@
     "@nomicfoundation/hardhat-node-test-runner": "^3.0.7",
     "@nomicfoundation/hardhat-toolbox-viem": "^5.0.1",
     "@types/node": "^22.19.1",
+    "dotenv-cli": "^11.0.0",
     "eslint": "^8.53.0",
     "eslint-config-ponder": "^0.15.10",
     "hardhat": "^3.0.15",
