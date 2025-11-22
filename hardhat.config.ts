@@ -1,9 +1,13 @@
 import { defineConfig } from "hardhat/config";
 import hardhatNodeTestRunner from "@nomicfoundation/hardhat-node-test-runner";
+import hardhatToolboxViem from "@nomicfoundation/hardhat-toolbox-viem";
+import hardhatNetworkHelpers from "@nomicfoundation/hardhat-network-helpers";
 
 export default defineConfig({
   plugins: [
-    hardhatNodeTestRunner
+    hardhatNodeTestRunner,
+    hardhatToolboxViem,
+    hardhatNetworkHelpers
   ],
   solidity: {
     version: "0.8.28",
