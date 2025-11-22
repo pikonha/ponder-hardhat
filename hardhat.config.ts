@@ -14,13 +14,16 @@ export default defineConfig({
   },
   networks: {
     test: {
-      type: "edr-simulated",
-      mining: {
-        interval: 2000,
-      },
-      forking: {
-        url: "https://ethereum-mainnet.core.chainstack.com/8e1f370a43c98263dd585122b7aa3445",
-      }
+      url: "http://localhost:8545",
+      type: "http",
+
+      // type: "edr-simulated",
+      // mining: {
+      //   interval: 2000,
+      // },
+      // forking: {
+      //   url: "https://ethereum-mainnet.core.chainstack.com/8e1f370a43c98263dd585122b7aa3445",
+      // }
     }
   }
 });

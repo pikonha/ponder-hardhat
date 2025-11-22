@@ -9,9 +9,9 @@
     "codegen": "ponder codegen",
     "lint": "eslint .",
     "typecheck": "tsc",
-    "test:node": "hardhat node --network test",
+    "test:node": "pnpm hardhat node --fork $RPC_URL",
     "test:hardhat": "hardhat test nodejs",
-    "test": "start-server-and-test 'ponder dev --disable-ui' 42069/ready 'pnpm test:hardhat'"
+    "test": "start-server-and-test 'pnpm test:node' 8545 'ponder dev --disable-ui' 42069/ready 'pnpm test:hardhat'"
   },
   "devDependencies": {
     "@nomicfoundation/hardhat-network-helpers": "^3.0.3",
